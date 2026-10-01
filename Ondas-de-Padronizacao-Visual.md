@@ -1,3 +1,5 @@
+> Registro histórico de lotes. Não comprova conformidade de todas as imagens atuais. Referência vigente: [[Estado-Atual]] (01/10/2026).
+
 # Ondas de Padronização Visual da Vitrine
 
 Padrão oficial: imagens **400×400 px (1:1)**, produto centralizado, fundo branco puro **`#FFFFFF`** estrito, cache-buster `?t=<timestamp>`, selo verde "Curadoria HD" (`checkmark.seal.fill`).

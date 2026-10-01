@@ -1,3 +1,5 @@
+> **Estado atual — 01/10/2026:** [[Estado-Atual]] reúne contrato, integração, limitações e validação da sincronização. Registros anteriores abaixo são históricos.
+
 Welcome to the vejaOprecoApp wiki!
 
 ## Atualizações - 23 de maio

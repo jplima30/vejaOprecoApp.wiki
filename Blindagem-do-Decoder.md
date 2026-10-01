@@ -10,4 +10,8 @@ O banco pode trazer categorias novas ou chaves ausentes sem quebrar a lista de o
 5. **`FirebaseService` com `try?` + `compactMap`:** item defeituoso é descartado silenciosamente (`nil`), a coleção sobrevive.
 
 ## `CodingKeys` (contrato Firestore → Swift)
-`produto_id`, `produto_nome` → `produto`, `imagem_url` → `imagemURL`, `supermercado_id` → `supermercadoId`, `loja`, `validade`, `categoria`, `preco`, `unidade`.
+`produto_id`, `produto_nome` → `produto`, `imagem_url` → `imagemURL`, `supermercado_id` → `supermercadoId`, `loja`, `validade`, `categoria`, `preco`, `unidade`, `expira_em` → `expiraEm`.
+
+## Consulta atual (01/10/2026)
+
+`whereField("expira_em", isGreaterThanOrEqualTo: agora)` exclui expiradas e documentos sem o campo. `estaValida` refiltra o resultado; opcionais do modelo não removem essa restrição do servidor. Consulte [[Estado-Atual]].
